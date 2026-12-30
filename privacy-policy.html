@@ -1,5 +1,5 @@
 Privacy Policy for Beach Siege: Overrun
-Last updated: December 28, 2026
+Last updated: December 30, 2026
 
 Beach Siege: Overrun is operated by DubaTech Studio. This policy explains
 how the game handles player information, gameplay analytics, leaderboards,
@@ -17,17 +17,26 @@ a password or payment-card details. See Requests and deletion below for
 what is removed and what providers may retain.
 
 Age settings and children
-In version 2.0, Beach Siege asks Apple or Google Play for an age
-range at startup and when you request a recheck in Settings or after
-clearing a trial. The system may ask you or use a family sharing preference. The game keeps the result for
-the session only. It does not send the range to our servers or analytics
-providers. Declining sharing or pending store verification leaves local
-play available. Where the service is unsupported, a manual answer saves
-an age band on the device (under 13, 13–17 or 18 and over) and, for
-non-adult answers, the next annual review date. You can update your
-answer in Settings under Age & Privacy when that date arrives. Earlier
-13-and-over answers do not establish that a player is an adult. The game
-does not save or transmit the exact age or ask for a birth date.
+Starting with version 2.0.2, Beach Siege asks Apple or Google Play for an
+age range at startup. It checks again on a new day at camp for younger
+players or when you request a recheck. A parent may manage this sharing.
+A required store verification must be completed through the store.
+If a range is unavailable, declined or delayed, the game uses a saved
+manual answer or asks for your age in years. It saves a manual age band.
+For children under 13, it asks for the birthday month and day. Until that
+step is complete, the device remembers the latest possible eligibility
+date. It then keeps the date the child turns 13 until they reach that age.
+This date can reveal the child's birthday. For teens, a review date lets
+them update their age in Settings after a year. Older child saves without
+a birthday need a one-time entry when manual entry applies.
+Platform ranges stay in memory for the session. The game does not send
+your age, age source, birthday or eligibility date to our servers or
+analytics providers.
+In versions 2.0.0 and 2.0.1, declining age sharing leaves local play
+available. If age sharing is unsupported, a manual answer saves an age
+band and, for younger players, an annual review date on the device.
+These versions do not request a birthday.
+
 Players under 13, and players without an eligible age range, use local personal
 best scores. The game does not request a public leaderboard name, connect
 them to Unity leaderboards, initialize Google Play Games or Game Center,
@@ -76,13 +85,16 @@ as new successful backups replace them. Backups are restricted to
 disaster recovery, and deletion records must be reapplied after a restore.
 
 Leaderboards and platform game services
-Starting with version 2.0.1, the game automatically submits eligible
-scores for players who can use online services. It uses a guest name or
-an existing nickname and can retry saved scores when the game reconnects.
-Online leaderboards use a player identifier, display name, scores and
-gameplay results such as faction, rank and run time. Names, scores and
-ranking details may be visible to other players. Co-op teammates can
-also see your display name.
+Version 2.0.1 automatically submits eligible scores for online players.
+From version 2.0.2, Global Leaderboard is on by default from age 13.
+You can switch it off in Settings > Privacy independently of Gameplay Analytics. This stops
+new submissions and retries while off. Scores already posted remain
+visible. Scores earned while off stay local. When on, the game submits
+eligible scores under a guest name or an existing nickname. It can retry
+saved scores when the game reconnects. Online leaderboards use a player
+identifier, display name, scores and gameplay results such as faction,
+rank and run time. Names, scores and ranking details may be visible to
+other players. Co-op teammates can also see your display name.
 You can keep your guest name or choose a nickname. The game and our
 server check new nicknames before saving them with Unity. If you choose
 to send a nickname report by email, the studio receives your email
@@ -101,14 +113,16 @@ to request deletion of records controlled by DubaTech Studio. Apple,
 Google and Unity also provide privacy controls for data they control.
 
 Gameplay analytics
-In version 2.0, with no previous choice, Gameplay Analytics starts on
-for adults. If Apple or Google Play returns a teen age range, collection
-stays off unless the player enables it. Where the platform age check
-is unsupported, Gameplay Analytics starts on for players who manually
-report an age of 13 or older. A saved preference takes priority for
-eligible players, including after an update. An age restriction stops
-collection without erasing that choice. You can change Gameplay Analytics
-separately from Google ad measurement in Settings.
+From version 2.0.2, first-party Gameplay Analytics and Global Leaderboard
+default to on at 13, whether you entered your age or the platform
+reported your age range. Both stay off until the saved eligibility date
+or until the platform reports an eligible range. Existing off choices
+are respected. Google ad measurement has a separate adult-only setting.
+In versions 2.0.0 and 2.0.1, analytics defaults to on for adults and
+players who manually report an age of 13 or older. If Apple or Google
+Play reports a teen age range, analytics starts off unless the player
+has chosen to enable it.
+
 DubaTech Studio operates gameplay analytics at orbs-stats.com to improve
 onboarding, progression, game balance and app quality.
 When Gameplay Analytics is enabled, the game sends a random installation
